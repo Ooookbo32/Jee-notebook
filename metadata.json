@@ -1,0 +1,8 @@
+{
+  "name": "Remix JEE Memory Vault",
+  "description": "Offline-first study vault for JEE aspirants to save tricks, shortcuts, formulas, and voice explanations organized by subject and chapter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
