@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">JEE Memory Vault</string>
+    <string name="vault_tagline">Offline tricks, formulas &amp; voice memory vault</string>
+    <string name="action_new_note">New Note</string>
+    <string name="action_new_chapter">New Chapter</string>
+    <string name="action_save_note">Save Note</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_record">Record</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_replay">Replay</string>
+    <string name="action_play">Play</string>
+    <string name="action_discard_audio">Remove Audio</string>
+    <string name="label_subjects">Subjects</string>
+    <string name="label_chapters">Chapters</string>
+    <string name="label_notes">Saved Notes</string>
+    <string name="label_note_title">Title</string>
+    <string name="hint_note_title">e.g. King\'s Property in Definite Integrals</string>
+    <string name="label_note_explanation">Written Explanation</string>
+    <string name="hint_note_explanation">Write the shortcut, key steps, edge cases, or formula derivation…</string>
+    <string name="label_voice_explanation">Voice Explanation</string>
+    <string name="label_chapter_name">Chapter Name</string>
+    <string name="hint_chapter_name">e.g. Integration</string>
+    <string name="label_chapter_description">Focus Topics (Optional)</string>
+    <string name="hint_chapter_description">e.g. Indefinite, Definite &amp; Area Under Curves</string>
+    <string name="msg_mic_permission_needed">Microphone permission is required to record voice explanations.</string>
+    <string name="action_grant_mic">Allow Microphone</string>
+    <string name="empty_chapters_title">No chapters yet</string>
+    <string name="empty_chapters_subtitle">Create your first chapter to start storing tricks and voice notes.</string>
+    <string name="empty_notes_title">No notes in this chapter</string>
+    <string name="empty_notes_subtitle">Tap New Note to save a formula, shortcut, or voice explanation.</string>
+    <string name="select_chapter_prompt">Select a chapter to view its tricks and voice notes.</string>
+</resources>
